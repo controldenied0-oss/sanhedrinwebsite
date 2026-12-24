@@ -103,7 +103,89 @@ footer{border-top-color:var(--rule)}
   nav{margin:10px 0 18px}
 }
 @media(max-width:355px){.emblem{flex-basis:84px;width:84px}.masthead{gap:7px}header h1{font-size:32px}.sub{letter-spacing:2px}}
-</style></head><body><div class="wrap"><header><div class="masthead"><div class="emblem"><img class="brand-art" src="https://ik.imagekit.io/sanhedrinuk/infernallegion/logo.png" alt="Infernal Legion emblem" width="152" height="152"></div><div class="masthead-copy"><div class="mark">— EST. 2021 —</div><h1>INFERNAL<br>LEGION</h1><div class="sub">PROMOTIONS</div></div></div><div class="location">UNDERGROUND METAL GIGS — LONDON, UK</div></header><nav><a href="#gigs">GIG ARCHIVE</a><a href="#contact">CONTACT</a></nav><main><div class="intro"><strong>INDEPENDENT UNDERGROUND METAL PROMOTION — LONDON, UK</strong><div class="genres">Death Metal &bull; Black Metal &bull; Thrash Metal &bull; Heavy Metal</div></div><section id="gigs"><h2>/// PREVIOUS GIGS</h2>
+
+/* The current show is the feature; the past listings form a compact archive. */
+#current-shows>h2{color:#d2bd8c}
+#gigs{margin-top:clamp(38px,7vw,64px);padding-top:clamp(17px,4vw,29px);border-top:1px solid var(--rule)}
+#gigs>h2{margin-top:0;border-bottom:0;padding-bottom:0}
+.show-ticket-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;
+  padding:8px 14px;background:#b99143;color:#090909;text-decoration:none;font-weight:bold}
+.show-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
+.show-event-link{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;
+  border:1px solid var(--rule);color:#c7af79;text-decoration:none;font-weight:bold}
+.show-event-link[href]:hover,.show-event-link[href]:focus-visible{border-color:#b99143;color:#e3c789}
+.show-event-link[aria-disabled="true"]{color:#a89a83}
+.show-subheading{margin:12px 0 0;color:#d2bd8c;font-size:14px;line-height:1.25}
+.show-subheading+.show-meta{margin-top:4px}
+.show-ticket-link:hover,.show-ticket-link:focus-visible{background:#d2bd8c;color:#090909}
+.current-show{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);
+  grid-template-areas:"poster details";
+  align-items:start;gap:18px;padding:clamp(13px,3vw,22px);
+  border:1px solid var(--rule);border-top:2px solid #8c6d36;background:#15110e}
+.current-show h3{margin:0 0 5px;color:#d2bd8c;font-size:clamp(25px,4vw,32px);line-height:1.12}
+.current-show .event-date{display:block;color:#cf916f;font-size:clamp(16px,3vw,19px);font-weight:bold;line-height:1.3}
+.show-blurb{margin:9px 0;color:#c4b69b;font-size:14px}
+.show-meta{display:grid;grid-template-columns:max-content 1fr;gap:4px 10px;margin:10px 0 0;font-size:13px}
+.show-meta dt{color:#c7af79}.show-meta dd{margin:0}
+.show-details{grid-area:details;min-width:0}
+.show-poster{grid-area:poster}
+.show-media{margin:0;min-width:0}
+.show-media figcaption{margin-top:5px;text-align:center;color:#c4b69b;font-size:12px}
+.show-media-slot{display:grid;place-items:center;overflow:hidden;border:1px dashed var(--rule);
+  background:#100e0c;color:#d2bd8c;font-size:14px;font-weight:bold;letter-spacing:2px}
+.show-poster .show-media-slot{aspect-ratio:2/3}
+#featured-reel[hidden]{display:none}
+#featured-reel{margin-top:12px}
+.featured-reel-preview{display:grid;grid-template-columns:88px minmax(0,1fr) auto;
+  gap:13px;align-items:center;padding:8px 12px 8px 8px;
+  border:1px solid var(--rule);background:#15110e;text-decoration:none}
+.featured-reel-preview img{display:block;width:88px;height:55px;object-fit:cover;background:#100e0c}
+.featured-reel-copy{display:grid;gap:2px;color:#d2bd8c;line-height:1.25}
+.featured-reel-copy span{font-size:12px;color:#bfb095}
+.featured-reel-play{color:#d2bd8c;font-size:17px}
+.featured-reel-preview:hover,.featured-reel-preview:focus-visible{border-color:#b99143}
+.featured-reel-preview:focus-visible{outline:2px solid #e3c789;outline-offset:3px}
+.show-media-slot img,.show-media-slot iframe{width:100%;height:100%;display:block;border:0}
+.show-media-slot img{object-fit:contain}
+nav a:focus-visible{outline:2px solid #e3c789;outline-offset:3px}
+@media(max-width:600px){.current-show{grid-template-columns:minmax(0,1fr);
+  grid-template-areas:"details" "poster";gap:16px}
+  .show-poster{width:100%;max-width:320px;justify-self:center}}
+</style></head><body><div class="wrap"><header><div class="masthead"><div class="emblem"><img class="brand-art" src="https://ik.imagekit.io/sanhedrinuk/infernallegion/logo.png" alt="Infernal Legion emblem" width="152" height="152"></div><div class="masthead-copy"><div class="mark">— EST. 2021 —</div><h1>INFERNAL<br>LEGION</h1><div class="sub">PROMOTIONS</div></div></div><div class="location">UNDERGROUND METAL GIGS — LONDON, UK</div></header><nav aria-label="Site navigation">
+<a href="#current-shows">CURRENT SHOWS</a><a href="#gigs">PAST SHOWS</a><a href="https://infernallegionpromo.bigcartel.com/">TICKETS</a><a href="#contact">CONTACT</a></nav><main><div class="intro"><strong>INDEPENDENT UNDERGROUND METAL PROMOTION — LONDON, UK</strong><div class="genres">Death Metal &bull; Black Metal &bull; Thrash Metal &bull; Heavy Metal</div></div>
+<section id="current-shows" aria-labelledby="current-shows-heading">
+  <h2 id="current-shows-heading">/// CURRENT SHOWS</h2>
+  <article class="current-show" aria-labelledby="current-show-title">
+    <div class="show-details">
+      <h3 id="current-show-title">TBA</h3>
+      <time class="event-date" datetime="2027-04-19">Monday 19 April 2027</time>
+      <p class="show-blurb">Infernal Legion Promotions presents a night of underground metal in London. Line-up and venue details will be announced here.</p>
+      <h4 class="show-subheading">Line-up</h4>
+      <dl class="show-meta">
+        <dt>Support</dt><dd>TBA</dd>
+      </dl>
+      <h4 class="show-subheading">Show details</h4>
+      <dl class="show-meta">
+        <dt>Venue</dt><dd>TBA</dd>
+        <dt>Doors</dt><dd>TBA</dd>
+      </dl>
+      <div class="show-actions">
+        <a class="show-ticket-link" href="https://infernallegionpromo.bigcartel.com/">Tickets</a>
+        <!-- When published, replace the placeholder with an anchor to the Facebook event. -->
+        <span class="show-event-link" role="link" aria-disabled="true">Facebook event · TBA</span>
+      </div>
+    </div>
+    <figure class="show-media show-poster">
+      <!-- Replace TBA with the poster image when approved. -->
+      <div class="show-media-slot">TBA</div>
+      <figcaption>Show poster</figcaption>
+    </figure>
+  </article>
+</section>
+<section id="featured-reel" aria-label="Featured promo" hidden>
+  <!-- Add the next announced show's promo thumbnail and link here, then remove hidden. -->
+</section>
+<section id="gigs" aria-labelledby="past-shows-heading"><h2 id="past-shows-heading">/// PAST SHOWS</h2>
 <article class="gig"><a class="poster" href="https://ik.imagekit.io/sanhedrinuk/posters/52.png" data-lightbox="true"><img src="https://ik.imagekit.io/sanhedrinuk/posters/52.png" alt="Helstar, Kaine and Sanhedrin gig poster" loading="eager"></a><div><div class="date">31 AUGUST 2026</div><div class="bands"><span><a href="https://www.instagram.com/helstarofficial/" target="_blank" rel="noopener noreferrer" aria-label="HELSTAR on Instagram">HELSTAR</a></span><span><a href="https://www.instagram.com/kaineband/" target="_blank" rel="noopener noreferrer" aria-label="KAINE on Instagram">KAINE</a></span><span><a href="https://www.instagram.com/sanhedrin_uk/" target="_blank" rel="noopener noreferrer" aria-label="SANHEDRIN on Instagram">SANHEDRIN</a></span></div><div class="venue">THE BLACK HEART / LONDON</div><button class="photo-toggle" id="photos-toggle" aria-controls="helstar-photos" aria-expanded="false">[ + ] LIVE PHOTOS — 18 IMAGES</button></div></article>
 <div id="helstar-photos" class="photo-archive" hidden><div class="photo-contents"></div></div>
 <article class="gig"><a class="poster" href="https://ik.imagekit.io/sanhedrinuk/posters/40.jpg" data-lightbox="true"><img src="https://ik.imagekit.io/sanhedrinuk/posters/40.jpg" alt="Skeletal Remains, Sawticide and Sanhedrin gig poster" loading="lazy"></a><div><div class="date">14 JUNE 2025</div><div class="bands"><span><a href="https://www.instagram.com/skeletalremainsofficial/" target="_blank" rel="noopener noreferrer" aria-label="SKELETAL REMAINS on Instagram">SKELETAL REMAINS</a></span><span><a href="https://www.instagram.com/sawticide/" target="_blank" rel="noopener noreferrer" aria-label="SAWTICIDE on Instagram">SAWTICIDE</a></span><span><a href="https://www.instagram.com/sanhedrin_uk/" target="_blank" rel="noopener noreferrer" aria-label="SANHEDRIN on Instagram">SANHEDRIN</a></span></div><div class="venue">HELGI'S / LONDON</div></div></article>
